@@ -76,8 +76,43 @@
         <input type="checkbox" id="skill1" name="skills" value="html">
         <label for="skill1">HTML</label>
 
-        <input type="text">
+        <input type="checkbox" id="skill2" name="skills" value="css">
+        <label for="skill2">CSS</label>
+
+        <input type="checkbox" id="skill3" name="skills" value="javascript">
+        <label for="skill3">Javascript</label>
+        <br><br>
+
+        <!--Range slider-->
+        <label for="interest">Coding Interest Level (1 to 10):</label><br>
+        <input type="range" id="interest" name="interest" min="1" max="10">
+        <br><br>
+
+        <!--Color Picker-->
+        <label for="favcolor">Choose Your Favourite Theme Color:</label>
+        <input type="color" id="favcolor" name="favcolor" value="#ff0000">
+        <br><br>
+
+        <!--File Upload-->
+        <label for="photo">Upload Profile Photo:</label><br>
+        <input type="file" id="photo" name="photo">
+        <br><br>
+
+        <!--Textarea (Multi-line Text)-->
+        <label for="about">Tell us About yourself/ Address:</label><br>
+        <textarea name="about" id="about" rows="4" cols="40" placeholder="Write something here...."></textarea>
     </fieldset>
+    <br>
+
+    <!--Terms Checkbox (Required)-->
+    <input type="checkbox" id="terms" name="terms" required>
+    <label for="terms">I agree to all terms and conditions.</label>
+    <br><br>
+
+    <!--Submit & Reset Buttons-->
+    <button type="submit">Register Now ✅</button>
+    <button type="reset">Clear Form 🔁</button>
    </form>
+   <!--FORM END-->
 </body>
 </html>
