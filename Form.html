@@ -10,7 +10,7 @@
     <p>Fill all the details carefully:</p>
 
     <!--FORM START-->
-    <form action="/submit-form" method="POST"></form>
+   <form action="/submit-form" method="POST">
     <!--SECTION 1: Personal Details Using Feildset & Legend-->
     <fieldset>
         <legend>
@@ -54,3 +54,30 @@
         <label for="other">Other</label>
     </fieldset>
     <br>
+
+    <!--SECTION 2: Course & Preferences-->
+    <fieldset>
+        <legend>
+            <b>Course & Skills Details</b>
+        </legend>
+
+        <!--Select & Option(Dropdown)-->
+        <label for="Course">Select your Course:</label><br>
+        <select name="Course" id="Course">
+            <option value="">-- Choose a Course --</option>
+            <option value="frontend">Frontend Development (HTML, CSS, JS)</option>
+            <option value="backend">Backend Development (Node, Python)</option>
+            <option value="fullstack">Full Stack Web Development</option>
+        </select>
+        <br><br>
+        
+        <!--Checkboxes (Ek se zyada select kr sakte hain)-->
+        <label>Skills You Already Know:</label><br>
+        <input type="checkbox" id="skill1" name="skills" value="html">
+        <label for="skill1">HTML</label>
+
+        <input type="text">
+    </fieldset>
+   </form>
+</body>
+</html>
