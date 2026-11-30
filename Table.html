@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prachi's HTML Table Example</title>
+</head>
+<body>
+    <h1>Student Performance Report 📊</h1>
+
+    <!--Table start (border="1" lines dikhane ke liye, cellpadding space ke liye)-->
+    <table border="1" cellpadding="10">
+
+        <!-- 1. Table Caption (Title)-->
+        <caption>
+            <b>Web Development Module Marks</b>
+        </caption>
+        <!-- 2. Table Header Section -->
+         <thead>
+            <tr>
+                <th>Category</th>
+                <th>Subjects</th>
+                <th>Max Marks</th>
+                <th>Marks Obtained</th>
+            </tr>
+         </thead>
+
+         <!-- 3. Table Main Body Section-->
+          <tbody>
+            <!--ROWSPAN EXAMPLE-->
+            <tr>
+                <td rowspan="2">
+                    <b>Frontend</b>
+                </td>
+                <td>HTML5</td>
+                <td>100</td>
+                <td>95</td>
+            </tr>
+
+            <tr>
+                <td>CSS3</td>
+                <td>100</td>
+                <td>90</td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <b>Programming</b>
+                </td>
+                <td>Javascript</td>
+                <td>100</td>
+                <td>88</td>
+            </tr>
+          </tbody>
+
+          <!-- 4. Table Footer Section-->
+           <tfoot>
+            <tr>
+                <!--COLSPAN EXAMPLE-->
+                <td colspan="2">
+                    <b>Grand Total</b>
+                </td>
+                <td>300</td>
+                <td>273</td>
+            </tr>
+
+            <tr>
+                <td colspan="4" align="center">
+                    <b>Result: Pass WITH DISTINCTION </b>
+                </td>
+            </tr>
+           </tfoot>
+    </table>
+</body>
+</html>
