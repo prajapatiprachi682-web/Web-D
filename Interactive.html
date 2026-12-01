@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prachi's Interactive HTML Element</title>
+</head>
+<body>
+    <h1>HTML Interactive Elements Demo 🖱️✨</h1>
+
+    <!-- 1. DETAILS & SUMMARY (FAQ ACCORDION)-->
+     <section>
+        <h2>1. Frequently Asked Questions (&lt; details&gt; &amp;&lt;summary&gt;)<h2>
+
+        <details open>
+            <summary>
+                <b>Q1. Kya HTML seekhne ke liye coding background zaroori hain?</b>
+            </summary>
+            <p>Bilkul nahi! HTML ek Markup Language hai aur sabse easy starting point hain.</p>
+        </details> 
+        <br>   
+
+        <details>
+            <summary>
+                <b>Q2. HTML ke baad kya seekhna chahiye?</b>
+            </summary>
+            <p>HTML ke baad website ko sundar banane ke liye <b>CSS</b>, aur logic dalne ke liye <b>JavaScript</b> seekhna chahiye.</p>
+        </details>
+     </section>
+     <hr>
+
+     <!-- 2. POPOVER ATTRIBUTE (ZERO-JAVASCRIPT Popup)-->
+      <section>
+        <h2>2. Instant Popover Card (Bina Javascript ke!)</h2>
+        <p>Niche wala button par click krke dekho:</p>
+        <button popovertarget="secretTip">Show Pro Tip 💡</button>
+        <div id="secretTip" popover=>
+           <h3>Prachi's Coding Tip🚀</h3> 
+           <p>Roz kam se kam 30 minute code khud type karke practice karo!</p>
+           <button popovertarget="secretTip" popovertargetaction="hide">Close ❌</button>
+        </div>
+      </section>
+      <hr>
+
+      <!-- 3. DIALOG ELEMENT (MODAL Popup Window)-->
+       <section>
+        <h2>3. Native Modal Popup (&lt;dialog&gt;)</h2>
+        <p>Ye popup screen ke center mein aata hai aur background ko lock kar deta hai:</p>
+        <button onclick="document.getElementById('welcomeModal').showModal()">Open Welcome Popup 🎉</button>
+
+        <dialog id="welcomeModal">
+            <h3>Congratulations Prachi! 🎓</h3>
+            <p>Tumne HTML ke saare important elements cover kar liye hain!</p>
+            <button onclick="document.getElementById('welcomeModal').close()">Band Karein</button>
+        </dialog>
+       </section>
+</body>
+</html>
