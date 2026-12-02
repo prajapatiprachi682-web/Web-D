@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prachi's Complete HTML Links Guide</title>
+</head>
+<body>
+
+    <header id="top">
+        <h1>HTML Anchor Tag (&lt;a&gt;) Masterclass 🔗</h1>
+        
+        <!-- 3. BOOKMARK LINKS (Same page par jump karne ke liye) -->
+        <nav>
+            <a href="#external">External Links</a> | 
+            <a href="#contact">Contact Links</a> | 
+            <a href="#image-link">Image Link</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- 1. EXTERNAL LINK (New Tab + Tooltip) -->
+        <section id="external">
+            <h2>1. External Website Link</h2>
+            <p>
+                Coding seekhne ke liye best website: 
+                <a 
+                    href="https://developer.mozilla.org" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    title="MDN Web Docs kholne ke liye click karein"
+                >
+                    Visit MDN Web Docs (Opens in New Tab) ↗️
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- 2. INTERNAL PAGE LINK & DOWNLOAD LINK -->
+        <section>
+            <h2>2. Internal Page & Download Link</h2>
+            
+            <!-- Apni website ka doosra page -->
+            <p>Mera portfolio dekhne ke liye: <a href="portfolio.html">Go to Portfolio Page</a></p>
+            
+            <!-- File Download Link -->
+            <p>Mera Resume download karein: <a href="prachi-resume.pdf" download>Download Resume (PDF) 📥</a></p>
+        </section>
+
+        <hr>
+
+        <!-- 4. EMAIL & PHONE LINKS -->
+        <section id="contact">
+            <h2>3. Direct Email & Call Links</h2>
+            
+            <p>Mujhe Email bhejne ke liye: <a href="mailto:prachi@example.com">prachi@example.com 📧</a></p>
+            
+            <p>Mujhe Call karne ke liye: <a href="tel:+919876543210">+91 98765-43210 📞</a></p>
+        </section>
+
+        <hr>
+
+        <!-- 5. IMAGE AS A LINK -->
+        <section id="image-link">
+            <h2>4. Clickable Image Link</h2>
+            <p>Niche di gayi photo par click karne par Wikipedia khulega:</p>
+            
+            <a href="https://www.wikipedia.org" target="_blank" rel="noopener noreferrer">
+                <img 
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=300" 
+                    alt="Click to visit Wikipedia" 
+                    width="250"
+                >
+            </a>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <!-- BACK TO TOP BOOKMARK LINK -->
+        <p><a href="#top">⬆️ Back to Top</a></p>
+        <p>&copy; 2026 Prachi Web Dev Notes</p>
+    </footer>
+
+</body>
+</html>
