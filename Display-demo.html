@@ -2,16 +2,70 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Block Vs Inline Element</title>
+    <title>Block vs Inline vs Inline-Block</title>
     <style>
-        body
-        {
-            font-family: Arial, Helvetica, sans-serif;
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        /* 1. BLOCK STYLE */
+        .block-box {
+            display: block; /* Default for div */
+            background-color: #ffcccc;
+            border: 2px solid red;
+            width: 220px;      /* Kaam karega ✅ */
+            height: 60px;      /* Kaam karega ✅ */
+            margin-top: 20px;  /* Kaam karega ✅ */
+        }
+
+        /* 2. INLINE STYLE */
+        .inline-box {
+            display: inline; /* Default for span */
+            background-color: #ccf2ff;
+            border: 2px solid blue;
+            width: 220px;      /* IGNORE hoga ❌ */
+            height: 60px;      /* IGNORE hoga ❌ */
+            margin-top: 20px;  /* IGNORE hoga ❌ */
+            margin-right: 10px;/* Sirf left/right margin kaam karega ✅ */
+        }
+
+        /* 3. INLINE-BLOCK STYLE */
+        .inline-block-box {
+            display: inline-block; /* CSS Magic! */
+            background-color: #ccffcc;
+            border: 2px solid green;
+            width: 220px;      /* Kaam karega ✅ */
+            height: 60px;      /* Kaam karega ✅ */
+            margin-top: 20px;  /* Kaam karega ✅ */
+            margin-right: 10px;
         }
     </style>
 </head>
 <body>
-    
+
+    <h1>Display Behaviour Live Demo 👀</h1>
+
+    <!-- 1. BLOCK ELEMENTS -->
+    <h2>1. Block-level (&lt;div&gt;) — Nayi line + Custom Size</h2>
+    <div class="block-box">Block Box 1 (New Line)</div>
+    <div class="block-box">Block Box 2 (New Line)</div>
+
+    <hr>
+
+    <!-- 2. INLINE ELEMENTS -->
+    <h2>2. Inline (&lt;span&gt;) — Same line, par Width/Height FAIL!</h2>
+    <span class="inline-box">Inline Span 1</span>
+    <span class="inline-box">Inline Span 2</span>
+    <p><small><i>(Dekho: Blue boxes par 220px width aur 60px height ka koi asar nahi hua!)</i></small></p>
+
+    <hr>
+
+    <!-- 3. INLINE-BLOCK ELEMENTS -->
+    <h2>3. Inline-Block (CSS) — Same line + Custom Size PASS!</h2>
+    <span class="inline-block-box">Inline-Block 1</span>
+    <span class="inline-block-box">Inline-Block 2</span>
+    <p><small><i>(Dekho: Green boxes ek hi line mein bhi hain aur 220x60 size bhi le rahe hain!)</i></small></p>
+
 </body>
 </html>
