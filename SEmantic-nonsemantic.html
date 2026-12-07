@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Semantic vs Non-Semantic Elements</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .box { border: 2px solid #333; padding: 10px; margin-bottom: 10px; }
+        .semantic { background-color: #e6ffe6; border-color: green; }
+        .non-semantic { background-color: #fff0e6; border-color: orange; }
+    </style>
+</head>
+<body>
+
+    <h1>Semantic vs Non-Semantic Structure 🧠</h1>
+
+    <!-- PART 1: NON-SEMANTIC APPROACH (Purana / Generic Tareeka) -->
+    <h2>1. Non-Semantic Way (Sirf &lt;div&gt; aur &lt;span&gt;) ❌</h2>
+    
+    <div class="box non-semantic">
+        <div id="top-bar">
+            <span><b>Prachi's Blog</b></span> | 
+            <a href="#">Home</a>
+        </div>
+        <div id="content">
+            <h3>My First Post</h3>
+            <p>Ye content ek generic <b>&lt;div&gt;</b> ke andar band hai.</p>
+        </div>
+        <div id="bottom-bar">
+            <p>&copy; 2026 Prachi</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- PART 2: SEMANTIC APPROACH (Modern HTML5 Pro Tareeka) -->
+    <h2>2. Semantic Way (Meaningful Tags) ✅</h2>
+
+    <div class="box semantic">
+        <header>
+            <span><b>Prachi's Blog</b></span> | 
+            <nav style="display: inline;">
+                <a href="#">Home</a>
+            </nav>
+        </header>
+
+        <main>
+            <article>
+                <h3>My First Post</h3>
+                <p>Ye content meaningful <b>&lt;main&gt;</b> aur <b>&lt;article&gt;</b> tags mein hai!</p>
+            </article>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Prachi</p>
+        </footer>
+    </div>
+
+</body>
+</html>
