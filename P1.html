@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Div vs Span Real Use</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        /* <div> se poora Card Box banaya */
+        .course-card {
+            border: 2px solid #4a90e2;
+            background-color: #f0f7ff;
+            width: 320px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        /* <span> se text ke andar ke hisse style kiye */
+        .highlight {
+            color: #d9534f;
+            font-weight: bold;
+        }
+
+        .badge {
+            background-color: #28a745;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>&lt;div&gt; vs &lt;span&gt; Real Example 🎯</h1>
+
+    <!-- 1. DIV: Poora card ek group mein rakhne ke liye -->
+    <div class="course-card">
+        
+        <!-- 2. SPAN: Heading ke saath ek chhota badge lagane ke liye -->
+        <h2>Web Dev Bootcamp <span class="badge">NEW</span></h2>
+        
+        <!-- 3. SPAN: Paragraph ki line tode bina sirf ek word highlight karne ke liye -->
+        <p>
+            Is course mein hum <span class="highlight">HTML, CSS aur JavaScript</span> 
+            bilkul zero se projects ke saath seekhenge.
+        </p>
+
+        <p>
+            Fees: <del>₹2000</del> <span class="highlight">₹499 Only!</span>
+        </p>
+
+        <button>Enroll Now 🚀</button>
+    </div>
+
+</body>
+</html>
