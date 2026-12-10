@@ -1,0 +1,89 @@
+/* 1. UNIVERSAL SELECTOR (*) - Poore page ke liye */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* 2. ELEMENT SELECTOR (body, img, h2, p) */
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%; /* Photo ko gol banane ke liye */
+    border: 4px solid #764ba2;
+}
+
+h2 {
+    color: #2d3748;
+    margin: 12px 0 5px 0;
+}
+
+/* 3. ID SELECTOR (#profile-card) - Unique main card box */
+#profile-card {
+    background-color: #ffffff;
+    width: 340px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* 4. CLASS SELECTORS (.role, .skill-badge, .connect-btn) - Reusable styles */
+.role {
+    color: #764ba2;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.bio {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.skills-box {
+    margin: 18px 0;
+}
+
+.skill-badge {
+    display: inline-block;
+    background-color: #edf2f7;
+    color: #4a5568;
+    padding: 5px 12px;
+    margin: 3px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.connect-btn {
+    background-color: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* 5. PSEUDO-CLASS SELECTOR (:hover) - Mouse le jane par color change */
+.connect-btn:hover {
+    background-color: #4c51bf;
+    transform: scale(1.05);
+}
+
+.skill-badge:hover {
+    background-color: #764ba2;
+    color: white;
+}
