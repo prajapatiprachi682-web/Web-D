@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* 1. ID SELECTOR (#) */
+#special-banner {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+/* 2. CLASS SELECTOR (.) - Reusable for multiple divs */
+.card {
+    width: 280px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 2px solid #333;
+    border-radius: 8px;
+}
+
+/* Extra helper classes */
+.pink-bg {
+    background-color: #ffe6f0;
+}
+
+.blue-bg {
+    background-color: #e6f7ff;
+}
+
+.editable-box {
+    border-color: green;
+}
