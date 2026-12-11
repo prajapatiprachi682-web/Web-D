@@ -1,0 +1,10 @@
+/* Ye External CSS file hai */
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.external-text {
+    color: purple;
+    font-size: 18px;
+}
