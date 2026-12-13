@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Units Masterclass</title>
+    <link rel="stylesheet" href="Units-demo.css">
+</head>
+<body>
+    <header class="heero-section">
+        <h1 class="heero-title">CSS Units Live Demo</h1>
+        <p class="heero-subtitle">Meri height 40vh hai!</p>
+    </header>
+
+    <main class="container">
+        <h2>1. Fixed (Px) vs percentage(%)</h2>
+        <p class="info-text">Browser Ki window ko chhota krke dekho - Red box fixed rahega, blue aur adjust hoga!</p>
+
+        <div class="px-box">Main 350px hoon (Fixed Size)</div>
+
+        <div class="parent-box">
+            <p>Main Parent Box hoon (80% width)</p>
+            <div class="percent-box">Main Child hoon (50% of Parent)</div>
+        </div>
+
+        <h2>2. Font Units: rem vs em</h2>
+        <p class="rem-text">Mera font-size 1.5rem hai (1.5 × 16px = 24px).</p>
+
+        <div class="em-parent">
+            Parent Font = 20px
+            <p class="em-child">Mera font-size 1.5em hai (1.5 × 20px = 30px)!</p>
+        </div>
+    </main>
+</body>
+</html>
