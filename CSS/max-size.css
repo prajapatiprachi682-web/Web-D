@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 20px;
+}
+
+.hint {
+    color: #555;
+    margin: 10px 0 20px 0;
+}
+
+/* 1. Fixed Width */
+.fixed-box {
+    width: 650px;
+    background-color: #ffcccc;
+    border: 2px solid #d63031;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* 2. Max-Width (Responsive) */
+.responsive-box {
+    max-width: 650px;
+    background-color: #ccffcc;
+    border: 2px solid #00b894;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* 3. Max-Height with Scrollbar */
+.scroll-box {
+    max-width: 450px;
+    max-height: 140px;
+    overflow: auto; /* Extra text aane par andar scrollbar layega */
+    background-color: #e6f2ff;
+    border: 2px solid #0984e3;
+    padding: 15px;
+    border-radius: 8px;
+    line-height: 1.5;
+}
