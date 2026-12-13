@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Max-Width & Max-Height Demo 📏</title>
+    <link rel="stylesheet" href="max-size.css">
+</head>
+<body>
+
+    <h1>CSS max-width &amp; max-height Demo 📏</h1>
+    <p class="hint">Browser ki window ko chhota karke dekho — pehla box katega, doosra apne aap adjust hoga!</p>
+
+    <!-- 1. FIXED WIDTH BOX (Problem on small screens) -->
+    <div class="fixed-box">
+        <h3>1. Fixed width: 650px ❌</h3>
+        <p>Main hamesha 650px ka hi rahunga. Chhoti screen par main kat jaunga!</p>
+    </div>
+
+    <!-- 2. MAX-WIDTH BOX (Responsive Solution) -->
+    <div class="responsive-box">
+        <h3>2. max-width: 650px ✅</h3>
+        <p>Main zyada se zyada 650px tak jaunga, lekin screen chhoti hone par main khud shrink hokar fit ho jaunga!</p>
+    </div>
+
+    <!-- 3. MAX-HEIGHT + OVERFLOW AUTO BOX -->
+    <div class="scroll-box">
+        <h3>3. max-height: 140px + overflow: auto 📜</h3>
+        <p>
+            Meri height 140px se zyada nahi badh sakti. Jab mere andar bahut saara text aa jata hai, 
+            toh main box se bahar nikalne ke bajaye apne andar hi ek scrollbar bana leta hoon! 
+            Ye feature websites par Terms &amp; Conditions, Notifications, ya Chat boxes banane ke liye 
+            bahut zyada kaam aata hai. Scroll karke niche ka text padho... 
+            Congratulations Prachi, ab tumhe max-width aur max-height dono aa gaye hain! 🎉
+        </p>
+    </div>
+
+</body>
+</html>
