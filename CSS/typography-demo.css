@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    font-family: 'Poppins', sans-serif; /* Google Font Applied! */
+    background-color: #eef2f7;
+    padding: 30px;
+}
+
+.article-card {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* 1. TEXT-TRANSFORM & LETTER-SPACING */
+.category-tag {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #2575fc;
+    text-transform: uppercase; /* Sab letters CAPITAL ho jayenge */
+    letter-spacing: 2px;       /* Letters ke beech gap */
+    margin-bottom: 10px;
+}
+
+/* 2. FONT-WEIGHT & TEXT-SHADOW */
+.article-title {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #1e272e;
+    line-height: 1.3;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    margin-bottom: 8px;
+}
+
+/* 3. FONT-STYLE & LIGHT WEIGHT */
+.author-info {
+    font-size: 0.9rem;
+    font-weight: 300;
+    font-style: italic;
+    color: #7f8c8d;
+    margin-bottom: 20px;
+}
+
+/* 4. LINE-HEIGHT & TEXT-ALIGN */
+.article-body {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #2f3542;
+    line-height: 1.7;     /* Lines ke beech aaramdayak gap */
+    text-align: justify;  /* Dono sides se barabar alignment */
+    margin-bottom: 20px;
+}
+
+/* 5. TEXT-DECORATION: LINE-THROUGH */
+.offer-text {
+    font-weight: 600;
+    color: #2ed573;
+    margin-bottom: 20px;
+}
+
+.old-price {
+    color: #ff4757;
+    text-decoration: line-through; /* Price par cut line */
+    margin-right: 8px;
+}
+
+/* 6. TEXT-DECORATION: NONE (Link ki underline hatane ke liye) */
+.read-btn {
+    display: inline-block;
+    background-color: #2575fc;
+    color: white;
+    text-decoration: none; /* Default blue underline gayab! */
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+}
