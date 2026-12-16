@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.box {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* 1. MAX-WIDTH */
+.max-w-box {
+    width: 100%;
+    max-width: 600px;
+    background-color: #dff9fb;
+    border: 2px solid #22a6b3;
+}
+
+/* 2. MIN-WIDTH */
+.min-w-box {
+    width: 30%;
+    min-width: 300px;
+    background-color: #ffeaa7;
+    border: 2px solid #fdcb6e;
+}
+
+/* 3. MIN-HEIGHT */
+.min-h-box {
+    width: 100%;
+    max-width: 600px;
+    min-height: 120px;
+    background-color: #e8f8f5;
+    border: 2px solid #1abc9c;
+}
+
+/* 4. MAX-HEIGHT */
+.max-h-box {
+    width: 100%;
+    max-width: 600px;
+    max-height: 110px;
+    overflow-y: auto; /* Limit cross hone par vertical scrollbar dikhayega */
+    background-color: #fadbd8;
+    border: 2px solid #e74c3c;
+}
