@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Min & Max Width/Height 📐</title>
+    <link rel="stylesheet" href="min-max-demo.css">
+</head>
+<body>
+
+    <h1>CSS Min &amp; Max Dimensions Demo 📐</h1>
+
+    <!-- 1. MAX-WIDTH (Responsive Box) -->
+    <div class="box max-w-box">
+        <h2>1. max-width: 600px (width: 100%)</h2>
+        <p>Browser window ko chhota karke dekho! Main 600px se bada nahi hounga, par chhoti screen par apne aap shrink ho jaunga.</p>
+    </div>
+
+    <!-- 2. MIN-WIDTH (Button / Box that won't shrink below limit) -->
+    <div class="box min-w-box">
+        <h2>2. min-width: 300px</h2>
+        <p>Screen kitni bhi chhoti ho jaye, main 300px se kam chauda nahi hounga!</p>
+    </div>
+
+    <!-- 3. MIN-HEIGHT (Auto-expanding Card) -->
+    <div class="box min-h-box">
+        <h2>3. min-height: 120px</h2>
+        <p>Meri minimum height 120px hai. Agar ismein zyada text likhoge, toh main apne aap niche ki taraf bada ho jaunga aur text bahar nahi niklega!</p>
+    </div>
+
+    <!-- 4. MAX-HEIGHT + OVERFLOW SCROLL -->
+    <div class="box max-h-box">
+        <h2>4. max-height: 110px (Scrollable Box)</h2>
+        <p>Meri height 110px se zyada nahi badh sakti!</p>
+        <p>Line 2: Zyada content aane par maine scrollbar bana liya hai.</p>
+        <p>Line 3: Chat boxes aur comments section mein yahi use hota hai.</p>
+        <p>Line 4: Scroll karke niche ka text padho! 🎉</p>
+    </div>
+
+</body>
+</html>
