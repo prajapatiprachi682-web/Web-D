@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-html, body {
+html,body {
     width: 100%;
     min-height: 100vh;
     font-family: 'Segoe UI', Arial, sans-serif;
@@ -12,7 +12,7 @@ html, body {
     padding: 30px;
 }
 
-.article-card {
+.article-card{
     width: 100%;
     max-width: 650px;
     background-color: white;
@@ -21,8 +21,7 @@ html, body {
     border: 1px solid #dcdde1;
 }
 
-/* 1. Text-Transform & Letter-Spacing */
-.category-tag {
+.category-tag{
     font-size: 0.85rem;
     font-weight: 700;
     color: #2575fc;
@@ -32,8 +31,7 @@ html, body {
     margin-bottom: 10px;
 }
 
-/* 2. Text-Align, Font-Weight & Text-Shadow */
-.main-title {
+.main-title{
     font-size: 2.2rem;
     font-weight: 800;
     color: #1e272e;
@@ -42,32 +40,29 @@ html, body {
     margin-bottom: 8px;
 }
 
-/* 3. Font-Style Italic */
-.author-info {
+.author-info{
+    font-size: 0.95rem;
     font-size: 0.95rem;
     font-style: italic;
     color: #7f8fa6;
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 200px;
 }
-
-.divider {
+.divider{
     margin-bottom: 20px;
     border: 0;
-    border-top: 1px solid #eee;
+    border-top: 1px solid#eee;
 }
 
-/* 4. Line-Height, Text-Indent & Justify */
-.body-paragraph {
+.body-paragraph{
     font-size: 1.05rem;
     color: #2f3640;
-    line-height: 1.8;      /* Lines ke beech aaramdayak gap */
-    text-indent: 40px;     /* Pehli line thoda andar se start hogi */
-    text-align: justify;   /* Dono edges barabar rahenge */
+    line-height: 1.8;
+    text-indent: 40px;
+    text-align: justify;
     margin-bottom: 20px;
 }
 
-/* 5. Capitalize & Word-Spacing */
 .spaced-quote {
     font-family: Georgia, serif;
     font-size: 1.1rem;
@@ -85,7 +80,6 @@ html, body {
     font-size: 1rem;
 }
 
-/* 6. Text-Decoration: Line-Through & None */
 .old-price {
     text-decoration: line-through;
     color: #e84118;
