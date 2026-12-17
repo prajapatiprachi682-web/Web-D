@@ -6,81 +6,95 @@
 
 html, body {
     width: 100%;
-    height: 100%;
-    font-family: 'Poppins', sans-serif; /* Google Font Applied! */
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
     background-color: #eef2f7;
     padding: 30px;
 }
 
 .article-card {
     width: 100%;
-    max-width: 600px;
-    background-color: #ffffff;
+    max-width: 650px;
+    background-color: white;
     padding: 30px;
     border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #dcdde1;
 }
 
-/* 1. TEXT-TRANSFORM & LETTER-SPACING */
+/* 1. Text-Transform & Letter-Spacing */
 .category-tag {
-    font-size: 0.8rem;
-    font-weight: 600;
+    font-size: 0.85rem;
+    font-weight: 700;
     color: #2575fc;
-    text-transform: uppercase; /* Sab letters CAPITAL ho jayenge */
-    letter-spacing: 2px;       /* Letters ke beech gap */
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
     margin-bottom: 10px;
 }
 
-/* 2. FONT-WEIGHT & TEXT-SHADOW */
-.article-title {
-    font-size: 1.9rem;
-    font-weight: 700;
+/* 2. Text-Align, Font-Weight & Text-Shadow */
+.main-title {
+    font-size: 2.2rem;
+    font-weight: 800;
     color: #1e272e;
-    line-height: 1.3;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
     margin-bottom: 8px;
 }
 
-/* 3. FONT-STYLE & LIGHT WEIGHT */
+/* 3. Font-Style Italic */
 .author-info {
-    font-size: 0.9rem;
-    font-weight: 300;
+    font-size: 0.95rem;
     font-style: italic;
-    color: #7f8c8d;
+    color: #7f8fa6;
+    text-align: center;
     margin-bottom: 20px;
 }
 
-/* 4. LINE-HEIGHT & TEXT-ALIGN */
-.article-body {
+.divider {
+    margin-bottom: 20px;
+    border: 0;
+    border-top: 1px solid #eee;
+}
+
+/* 4. Line-Height, Text-Indent & Justify */
+.body-paragraph {
+    font-size: 1.05rem;
+    color: #2f3640;
+    line-height: 1.8;      /* Lines ke beech aaramdayak gap */
+    text-indent: 40px;     /* Pehli line thoda andar se start hogi */
+    text-align: justify;   /* Dono edges barabar rahenge */
+    margin-bottom: 20px;
+}
+
+/* 5. Capitalize & Word-Spacing */
+.spaced-quote {
+    font-family: Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #6a11cb;
+    text-transform: capitalize;
+    word-spacing: 4px;
+    background-color: #f8f5ff;
+    padding: 15px;
+    border-left: 4px solid #6a11cb;
+    margin-bottom: 20px;
+}
+
+.footer-row {
     font-size: 1rem;
-    font-weight: 400;
-    color: #2f3542;
-    line-height: 1.7;     /* Lines ke beech aaramdayak gap */
-    text-align: justify;  /* Dono sides se barabar alignment */
-    margin-bottom: 20px;
 }
 
-/* 5. TEXT-DECORATION: LINE-THROUGH */
-.offer-text {
-    font-weight: 600;
-    color: #2ed573;
-    margin-bottom: 20px;
-}
-
+/* 6. Text-Decoration: Line-Through & None */
 .old-price {
-    color: #ff4757;
-    text-decoration: line-through; /* Price par cut line */
-    margin-right: 8px;
+    text-decoration: line-through;
+    color: #e84118;
+    margin-right: 5px;
 }
 
-/* 6. TEXT-DECORATION: NONE (Link ki underline hatane ke liye) */
-.read-btn {
-    display: inline-block;
-    background-color: #2575fc;
-    color: white;
-    text-decoration: none; /* Default blue underline gayab! */
-    font-weight: 600;
-    padding: 10px 20px;
-    border-radius: 6px;
-    letter-spacing: 0.5px;
+.custom-link {
+    text-decoration: none; /* Default underline hata di */
+    color: #2575fc;
+    font-weight: bold;
+    margin-left: 20px;
 }
