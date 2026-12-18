@@ -1,0 +1,51 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8fafc;
+    padding: 30px;
+}
+
+/* 1. OUTER WRAPPER (Margin dikhane ke liye) */
+.margin-area {
+    background-color: #fef3c7; /* Halka yellow = Margin area */
+    border: 2px dashed #d97706;
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+/* 2. REAL BOX MODEL DEMO */
+.demo-box {
+    /* CONTENT SIZE */
+    width: 260px;
+    background-color: #dbeafe; /* Light blue = Content + Padding area */
+    color: #1e3a8a;
+
+    /* PADDING (Andar ki space) */
+    padding: 25px;
+
+    /* BORDER (Box ki boundary) */
+    border: 6px solid #2563eb;
+    border-radius: 12px;
+
+    /* MARGIN (Bahar ki space) */
+    margin: 30px;
+}
+
+/* 3. CONTENT-BOX VS BORDER-BOX COMPARISON */
+.compare-box {
+    width: 250px;
+    padding: 25px;
+    border: 5px solid #dc2626;
+    margin-bottom: 15px;
+    background-color: #fee2e2;
+    font-weight: bold;
+}
+
+.default-size {
+    box-sizing: content-box; /* Total width ban jayegi: 250 + 50 + 10 = 310px! */
+}
+
+.pro-size {
+    box-sizing: border-box; /* Total width exact 250px hi rahegi! */
+    border-color: #16a34a;
+    background-color: #dcfce7;
+}
