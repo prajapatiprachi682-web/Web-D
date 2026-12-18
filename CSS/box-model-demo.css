@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #eef2f7;
+    padding: 40px 20px;
+}
+
+.profile-card{
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto 30px auto;
+    background-color: white;
+    border: 2px solid #dfe4ea;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.avatar{
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 15px auto;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 74px;
+    border: 3px solid #ffffff;
+    outline: 3px solid #6a11cb;
+    border-radius: 50%;
+}
+
+.name{
+    color: #1e272e;
+    margin-bottom: 5px;
+}
+
+.role {
+    color: #7f8fa6;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.bio-box {
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    background-color: #f8f5ff;
+    border-left: 4px solid #6a11cb;
+    text-align: left;
+    font-size: 0.95rem;
+    color: #2f3640;
+    line-height: 1.5;
+}
+
+.status-badge{
+    padding: 8px 16px;
+    margin-bottom: 20px;
+    border: 2px dashed #2ed573;
+    border-radius: 8px;
+    background-color: #e8f8f5;
+    color: #0b532c;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.follow-btn{
+    padding: 12px 35px;
+    background-color: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.second-box {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;           /* Center aligned */
+    padding: 20px;
+    background-color: #fff3cd;
+    border: 2px solid #ffc107;
+    border-radius: 10px;
+    color: #856404;
+    text-align: center;
+}
