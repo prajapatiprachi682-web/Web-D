@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Chapter 3: The Box Model 📦</title>
+    <link rel="stylesheet" href="box-model.css">
+</head>
+<body>
+
+    <h1>1. CSS Box Model ke 4 Layers 📦</h1>
+    <p>Yellow dashed area = <b>Margin</b> | Blue line = <b>Border</b> | Andar ki blue space = <b>Padding</b></p>
+
+    <div class="margin-area">
+        <div class="demo-box">
+            <b>Main Content Area</b><br>
+            Mere chaaron taraf 25px padding, 6px border, aur 30px margin hai!
+        </div>
+    </div>
+
+    <hr>
+
+    <h1>2. <code>content-box</code> vs <code>border-box</code> Magic 🪄</h1>
+    <p>Dono boxes ko CSS mein <code>width: 250px</code> di gayi hai — dekho size mein kitna fark hai:</p>
+
+    <div class="compare-box default-size">
+        1. content-box (Default)<br>
+        <small>Width 250px + Padding + Border = 310px (Bada ho gaya!)</small>
+    </div>
+
+    <div class="compare-box pro-size">
+        2. border-box (Pro Way ✅)<br>
+        <small>Padding aur Border andar hi adjust ho gaye — Exact 250px!</small>
+    </div>
+
+</body>
+</html>
