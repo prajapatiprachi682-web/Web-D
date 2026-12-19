@@ -1,0 +1,77 @@
+/* Google Font apply karna */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5; /* HEX Color */
+}
+
+/* 1. BACKGROUND IMAGE + RGBA OVERLAY (Hero Banner) */
+.hero-banner {
+    /* Linear gradient ke saath RGBA transparency lagakar image ko thoda dark kiya taaki white text saaf dikhe */
+    background-image: 
+        linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)),
+        url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-banner h1 {
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.hero-banner p {
+    font-size: 16px;
+    color: rgb(203, 213, 225); /* RGB Color */
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+    line-height: 1.6;
+}
+
+/* 2. LINEAR GRADIENT BUTTON */
+.gradient-btn {
+    background: linear-gradient(90deg, #ff6b6b, #f06595);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* 3. GRADIENT CARD SECTION */
+.cards-container {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.color-card {
+    display: inline-block;
+    width: 260px;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 15px;
+    color: white;
+    text-align: left;
+}
+
+.card-1 {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.card-2 {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+.card-3 {
+    background: radial-gradient(circle at top left, #ff9a9e, #f6416c);
+}
