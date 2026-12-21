@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+.top-banner {
+    background-color: #1e272e;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+/* 1. POSITION: STICKY */
+.sticky-nav {
+    position: sticky;
+    top: 0; /* Jaise hi top par pahunchega, chipak jayega */
+    background-color: #2575fc;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 1.05rem;
+    z-index: 10; /* Scroll karte waqt sabke upar rahe */
+}
+
+.content {
+    padding: 30px 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+h2 {
+    margin: 25px 0 15px 0;
+    color: #2f3640;
+}
+
+/* 2. POSITION: RELATIVE (Parent) */
+.product-card {
+    position: relative; /* Absolute child ko iske andar bandhne ke liye */
+    width: 300px;
+    padding: 30px 20px 20px 20px;
+    background-color: white;
+    border: 2px solid #dfe4ea;
+    border-radius: 12px;
+}
+
+/* POSITION: ABSOLUTE (Child) */
+.sale-badge {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    background-color: #ff4757;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+/* 3. Z-INDEX OVERLAP */
+.z-container {
+    position: relative;
+    height: 150px;
+}
+
+.z-box {
+    position: absolute;
+    width: 180px;
+    height: 90px;
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.box-back {
+    top: 0;
+    left: 0;
+    background-color: #6a11cb;
+    z-index: 1;
+}
+
+.box-front {
+    top: 40px;
+    left: 70px;
+    background-color: #2ed573;
+    z-index: 2; /* Bada number = Upar dikhega */
+}
+
+/* Scroll karne ke liye extra space */
+.scroll-area {
+    margin-top: 40px;
+    height: 900px;
+    padding: 20px;
+    background-color: #dfe4ea;
+    border-radius: 10px;
+    line-height: 2;
+}
+
+/* 4. POSITION: FIXED */
+.fixed-chat-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 20;
+}
