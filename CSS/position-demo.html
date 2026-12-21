@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position Masterclass 📍</title>
+    <link rel="stylesheet" href="position-demo.css">
+</head>
+<body>
+    <div class="top-banner">
+        <h1>Scroll Down to see Sticky &amp; Fixed magic! ⬇️</h1>
+    </div>
+    <nav class="sticky-nav">
+        I am a <b>STICKY</b> Navbaar (top: 0 par chipak jaunga!) 🧲
+    </nav>
+    <main  class="content">
+        <h2>1. Relative Parent + Absolute Badge</h2>
+        <div class="product-card">
+            <span class="sale-badge">50% OFF</span>
+            <h3>Wev Dev Course</h3>
+            <p>Card par <b>position: relative</b> hai, aur red badge par <b>position: absolute </b>!</p>
+        </div>
+        <h2>2. z-index Overlapping Boxes</h2>
+        <div class="z-container">
+            <div class="z-box box-back">z-index: 1 (Peeche)</div>
+            <div class="z-box box-front">z-index: 2 (Upar)</div>
+        </div>
+        <div class="scroll-area">
+            <p>Niche scroll karte raho...</p>
+            <p>Dekho upar wala Navbar chipka hua hai (sticky) aur bottom-right wala button bhi apni jagah fix hai (fixed)!</p>
+        </div>
+    </main>
+    <button class="fixed-chat-btn">💬 Chat Help (Fixed)</button>
+</body>
+</html>
