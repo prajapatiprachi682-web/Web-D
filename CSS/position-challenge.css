@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: white;
+    height: 1500px; /* Scroll test karne ke liye extra height */
+}
+
+.top-header {
+    /* TASK 1: Sticky Header + z-index */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    
+    background-color: #1e293b;
+    padding: 16px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 2px solid #334155;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.page-content {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.video-box {
+    /* TASK 2: Relative Parent Container */
+    position: relative;
+    
+    border-radius: 16px;
+    overflow: hidden;
+    border: 2px solid #334155;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+}
+
+.thumbnail {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+.live-badge {
+    /* TASK 3: Absolute Top-Left Badge */
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    
+    background-color: #dc2626;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.reaction-card {
+    position: absolute;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.card-back {
+    /* TASK 4: Peeche wala card (chhota z-index) */
+    background-color: #334155;
+    bottom: 35px;
+    right: 45px;
+    z-index: 1;
+}
+
+.card-front {
+    /* TASK 4: Upar wala card (bada z-index) */
+    background-color: #6366f1;
+    bottom: 15px;
+    right: 15px;
+    z-index: 2;
+}
+
+.notes-section {
+    margin-top: 25px;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+.notes-section h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.ask-doubt-btn {
+    /* TASK 5: Fixed Bottom-Right Floating Button */
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 200;
+    
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(16, 185, 129, 0.4);
+    transition: 0.3s;
+}
+
+.ask-doubt-btn:hover {
+    background-color: #059669;
+    transform: scale(1.05);
+}
