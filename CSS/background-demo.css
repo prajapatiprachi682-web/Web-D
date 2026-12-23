@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* 1. PARALLAX HERO BANNER */
+.parallax-hero {
+    width: 100%;
+    height: 60vh;
+    background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Scroll par image fix rahegi! */
+}
+
+.hero-overlay {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* GRADIENT TEXT (background-clip: text) */
+.gradient-text {
+    font-size: 2.8rem;
+    font-weight: 800;
+    background-image: linear-gradient(to right, #ffeaa7, #ff7675);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 10px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 20px 100px 20px;
+}
+
+h2 {
+    margin: 25px 0 15px 0;
+    color: #2f3640;
+}
+
+.grid-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* 2. COVER vs CONTAIN */
+.img-box {
+    width: 380px;
+    height: 220px;
+    border: 3px solid #2c3e50;
+    border-radius: 10px;
+    background-color: #dcdde1;
+    background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600");
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+}
+
+.img-box span {
+    background-color: rgba(0, 0, 0, 0.65);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.cover-box {
+    background-size: cover;
+}
+
+.contain-box {
+    background-size: contain;
+}
+
+/* 3. GRADIENTS */
+.grad-box {
+    width: 380px;
+    height: 150px;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linear-grad {
+    background-image: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.radial-grad {
+    background-image: radial-gradient(circle, #ff9a9e, #f6416c);
+}
