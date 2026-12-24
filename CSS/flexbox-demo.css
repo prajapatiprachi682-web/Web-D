@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* 1. NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Logo left, links right */
+    align-items: center;            /* Vertically center */
+    background-color: #1e272e;
+    color: white;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px; /* Links ke beech gap */
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+/* 2. PERFECTLY CENTERED HERO */
+.hero {
+    height: 35vh;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    display: flex;
+    flex-direction: column;   /* Heading upar, text niche */
+    justify-content: center;  /* Vertical center (kyunki direction column hai!) */
+    align-items: center;      /* Horizontal center */
+    text-align: center;
+    padding: 20px;
+    gap: 10px;
+}
+
+/* 3. RESPONSIVE CARDS */
+.cards-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;          /* Jagah kam hone par agli line mein aa jao */
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 2px solid #dfe4ea;
+    border-radius: 10px;
+    padding: 20px;
+    width: 260px;
+    min-height: 140px;
+}
+
+.special-card {
+    flex-grow: 1;             /* Bachi hui khali space bhar dega */
+    background-color: #e8f8f5;
+    border-color: #2ed573;
+}
