@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #f1f5f9;
+}
+
+/* 1. FLEXBOX NAVBAR (Logo Left, Links Right, Vertically Center) */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Left aur Right mein bhej diya */
+    align-items: center;            /* Upar-niche se bilkul center */
+    background-color: #1e293b;
+    color: white;
+    padding: 15px 40px;
+}
+
+.nav-links {
+    display: flex; /* Links ko ek line mein laane ke liye */
+    gap: 25px;     /* Links ke beech barabar doori */
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* 2. PERFECT CENTERING DEMO (Hero Box) */
+.hero-box {
+    display: flex;
+    flex-direction: column;  /* Heading aur button upar-niche rakhne ke liye */
+    justify-content: center; /* Vertically center */
+    align-items: center;     /* Horizontally center */
+    height: 220px;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: white;
+    text-align: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.hero-btn {
+    background-color: white;
+    color: #4f46e5;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* 3. FLEX-WRAP & GAP CARDS CONTAINER */
+.cards-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.cards-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+.cards-wrapper {
+    display: flex;
+    flex-wrap: wrap;         /* Screen chhoti hone par cards niche line mein aa jayenge! */
+    justify-content: center; /* Cards center mein rahenge */
+    gap: 20px;               /* Har card ke beech 20px gap */
+}
+
+.card {
+    background-color: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #4f46e5;
+}
+
+.card h3 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.5;
+}
