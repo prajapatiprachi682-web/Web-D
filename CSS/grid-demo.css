@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 25px;
+}
+
+.page-title {
+    text-align: center;
+    color: #1e272e;
+    margin-bottom: 20px;
+}
+
+.sub-title {
+    text-align: center;
+    color: #2f3640;
+    margin: 35px 0 15px 0;
+}
+
+/* 1. MAIN DASHBOARD GRID */
+.grid-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    gap: 15px;
+}
+
+.item {
+    padding: 25px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.05rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.header {
+    grid-column: 1 / -1; /* First line se last line tak poora failao */
+    background-color: #1e272e;
+}
+
+.sidebar {
+    grid-row: span 2; /* 2 rows ki oonchai lega */
+    background-color: #6a11cb;
+}
+
+.main-box {
+    grid-column: span 2; /* 2 columns ki chaudai lega */
+    min-height: 120px;
+    background-color: #2575fc;
+}
+
+.card {
+    min-height: 100px;
+    background-color: #2ed573;
+}
+
+.footer {
+    grid-column: 1 / -1; /* Full width footer */
+    background-color: #353b48;
+}
+
+/* 2. AUTO-RESPONSIVE GRID */
+.auto-grid {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.auto-card {
+    background-color: #ff6b81;
+    color: white;
+    font-weight: bold;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
