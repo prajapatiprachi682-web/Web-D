@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Chapter 4: Positioning & z-index 📍</title>
+    <link rel="stylesheet" href="chapter4.css">
+</head>
+<body>
+
+    <div class="intro-banner">
+        <h2>Page ko Niche Scroll Karke Dekho 👇</h2>
+    </div>
+
+    <!-- 1. STICKY ELEMENT -->
+    <nav class="sticky-nav">
+        📌 Sticky Navbar (Main scroll karne par top par chipak jaunga!)
+    </nav>
+
+    <main class="container">
+
+        <!-- 2. RELATIVE & ABSOLUTE DEMO -->
+        <section class="product-card">
+            <span class="sale-badge">50% OFF 🔥 (Absolute)</span>
+            <h3>Frontend Mastery Course</h3>
+            <p>
+                Ye card <code>position: relative</code> hai, isliye laal badge 
+                <code>position: absolute</code> ke saath iske corner par perfect baitha hai!
+            </p>
+        </section>
+
+        <!-- 3. Z-INDEX DEMO -->
+        <section class="product-card">
+            <h3><code>z-index</code> Layering Demo 📚</h3>
+            <p>Orange box ka <code>z-index: 2</code> hai aur Blue box ka <code>z-index: 1</code>, isliye Orange upar hai:</p>
+            
+            <div class="z-wrapper">
+                <div class="z-box box-1">Blue Box (z-index: 1)</div>
+                <div class="z-box box-2">Orange Box (z-index: 2)</div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 4. FIXED ELEMENT -->
+    <button class="fixed-chat-btn">💬 Fixed Help Button</button>
+
+</body>
+</html>
