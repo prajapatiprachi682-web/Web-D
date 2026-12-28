@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #dfe4ea;
+}
+
+/* 1. ::before & ::after on Heading */
+.fancy-title {
+    font-size: 1.6rem;
+    color: #1e272e;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.fancy-title::before {
+    content: "✨ ";
+}
+
+.fancy-title::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #2575fc;
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}
+
+/* 2. ::first-letter & ::first-line */
+.story-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #2f3640;
+    margin-bottom: 20px;
+}
+
+.story-text::first-letter {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #6a11cb;
+    float: left;
+    line-height: 1;
+    margin-right: 8px;
+}
+
+.story-text::first-line {
+    font-weight: 600;
+    color: #1e272e;
+}
+
+/* 3. ::selection (Text select karne par) */
+::selection {
+    background-color: #ff6b81;
+    color: white;
+}
+
+/* 4. ::marker (List bullets) */
+.custom-list {
+    margin-left: 20px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.custom-list li::marker {
+    color: #2575fc;
+    font-size: 1.2rem;
+}
+
+/* 5. ::after on Required Label */
+.required-label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #2f3640;
+}
+
+.required-label::after {
+    content: " *";
+    color: #ff4757;
+}
+
+/* 6. ::placeholder on Input */
+.custom-input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid #dcdde1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.custom-input::placeholder {
+    color: #6a11cb;
+    font-style: italic;
+}
+
+/* 7. ::after on Button */
+.next-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.next-btn::after {
+    content: " →";
+}
