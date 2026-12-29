@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 30px 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #1e272e;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 1.15rem;
+    color: #2f3640;
+    margin: 25px 0 12px 0;
+}
+
+/* 1. SMOOTH BUTTON */
+.smooth-btn {
+    padding: 14px 30px;
+    background-color: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    /* Transition hamesha base class mein lagate hain! */
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.smooth-btn:hover {
+    background-color: #6a11cb;
+    transform: scale(1.06);
+    box-shadow: 0 8px 20px rgba(106, 17, 203, 0.35);
+}
+
+/* 2. TIMING FUNCTION RACE */
+.race-track {
+    background-color: #dfe4ea;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.racer {
+    width: 110px;
+    padding: 10px;
+    background-color: #ff4757;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    text-align: center;
+    transition-property: width, background-color;
+    transition-duration: 1.2s;
+}
+
+/* Hover karne par sabki width 100% hogi, par alag speed pattern mein! */
+.race-track:hover .racer {
+    width: 100%;
+    background-color: #2ed573;
+}
+
+.linear   { transition-timing-function: linear; }
+.ease     { transition-timing-function: ease; }
+.ease-in  { transition-timing-function: ease-in; }
+.ease-out { transition-timing-function: ease-out; }
+
+/* 3. CARD LIFT EFFECT */
+.lift-card {
+    background-color: white;
+    padding: 25px;
+    border: 2px solid #dfe4ea;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lift-card:hover {
+    transform: translateY(-6px);
+    border-color: #2575fc;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
