@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-Classes Demo 🖱️</title>
+    <link rel="stylesheet" href="pseudo-classes.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>CSS Pseudo-Classes 🖱️✨</h1>
+
+        <!-- 1. :hover & :active -->
+        <div class="btn-group">
+            <button class="action-btn">Hover &amp; Click Me</button>
+            <button class="action-btn" disabled>Disabled Button</button>
+        </div>
+
+        <!-- 2. :focus -->
+        <div class="form-group">
+            <label for="username">Click inside to see :focus effect:</label>
+            <input type="text" id="username" placeholder="Type your name...">
+        </div>
+
+        <!-- 3. :checked -->
+        <div class="check-group">
+            <input type="checkbox" id="agree">
+            <label for="agree">Check me! (Label color badlega)</label>
+        </div>
+
+        <!-- 4. :first-child, :last-child, :nth-child(even) -->
+        <h2>Course Checklist (Structural Selectors)</h2>
+        <ul class="topic-list">
+            <li>HTML5 Fundamentals (first-child)</li>
+            <li>CSS Box Model (even)</li>
+            <li>CSS Flexbox (odd)</li>
+            <li>CSS Grid Layout (even)</li>
+            <li>CSS Pseudo-Classes (last-child)</li>
+        </ul>
+    </div>
+
+</body>
+</html>
