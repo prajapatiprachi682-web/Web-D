@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #dfe4ea;
+}
+
+h1 {
+    text-align: center;
+    color: #1e272e;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.15rem;
+    color: #2f3640;
+    margin: 20px 0 10px 0;
+}
+
+/* 1. :hover, :active, :disabled */
+.btn-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.action-btn {
+    flex: 1;
+    padding: 12px 16px;
+    background-color: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease; /* Smooth animation */
+}
+
+.action-btn:hover {
+    background-color: #1a5cd8;
+    transform: translateY(-2px); /* Halka upar uthega */
+}
+
+.action-btn:active {
+    transform: scale(0.95); /* Click karte hi halka dabe ga */
+}
+
+.action-btn:disabled {
+    background-color: #b2bec3;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* 2. :focus */
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #2f3640;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid #dcdde1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+    margin-bottom: 18px;
+}
+
+.form-group input:focus {
+    border-color: #6a11cb;
+    background-color: #f8f5ff;
+}
+
+/* 3. :checked (adjacent sibling + ke saath) */
+.check-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+}
+
+.check-group input:checked + label {
+    color: #2ed573;
+    text-decoration: underline;
+}
+
+/* 4. Structural Pseudo-Classes */
+.topic-list {
+    list-style: none;
+    border: 1px solid #dfe4ea;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.topic-list li {
+    padding: 10px 14px;
+    border-bottom: 1px solid #dfe4ea;
+}
+
+.topic-list li:nth-child(even) {
+    background-color: #f1f2f6; /* Alternate row color */
+}
+
+.topic-list li:first-child {
+    font-weight: bold;
+    color: #2575fc;
+}
+
+.topic-list li:last-child {
+    border-bottom: none;
+    font-weight: bold;
+    color: #6a11cb;
+}
