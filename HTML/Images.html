@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Images & Attributes Demo</title>
+</head>
+<body>
+    <h1>HTML Images & Attributes</h1>
+    <hr>
+
+    <!-- 1. Basic Online Image with src, alt & width -->
+    <h2>1. Online Image</h2>
+    <img 
+        src="https://via.placeholder.com/300x180" 
+        alt="Sample placeholder image" 
+        width="300"
+    >
+
+    <!-- 2. Local Image (Same folder mein agar photo.jpg ho) -->
+    <h2>2. Local Image (Fallback Alt Text Demo)</h2>
+    <p><em>Agar image file folder mein nahi hogi to niche alt text dikhega:</em></p>
+    <img 
+        src="my-photo.jpg" 
+        alt="Meri profile photo" 
+        width="250" 
+        height="250"
+    >
+
+    <!-- 3. Semantic Figure & Figcaption -->
+    <h2>3. Image with Caption (&lt;figure&gt; &amp; &lt;figcaption&gt;)</h2>
+    <figure>
+        <img 
+            src="https://via.placeholder.com/350x200" 
+            alt="Web development setup" 
+            width="350"
+        >
+        <figcaption>Figure 1: Ek clean web development workspace example.</figcaption>
+    </figure>
+
+    <!-- 4. Bonus: Clickable Image (Image ke andar Link) -->
+    <h2>4. Clickable Image</h2>
+    <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">
+        <img 
+            src="https://via.placeholder.com/200x80?text=Click+Me" 
+            alt="Click karke Google par jayein"
+        >
+    </a>
+</body>
+</html>
