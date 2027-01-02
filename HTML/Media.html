@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Multimedia Elements Demo</title>
+</head>
+<body>
+    <h1>HTML Multimedia (Audio &amp; Video)</h1>
+    <hr>
+
+    <!-- 1. Audio Tag with Multiple Sources -->
+    <h2>1. Audio Player</h2>
+    <audio controls loop>
+        <source src="song.mp3" type="audio/mpeg">
+        <source src="song.ogg" type="audio/ogg">
+        <!-- Fallback text agar browser audio support na kare -->
+        Aapka browser audio tag support nahi karta.
+    </audio>
+
+    <hr>
+
+    <!-- 2. Video Tag with Controls & Poster -->
+    <h2>2. Video Player</h2>
+    <video width="400" controls poster="thumbnail.jpg">
+        <source src="demo-video.mp4" type="video/mp4">
+        <source src="demo-video.webm" type="video/webm">
+        Aapka browser video tag support nahi karta.
+    </video>
+
+    <hr>
+
+    <!-- 3. Autoplay + Muted + Loop (Background video style) -->
+    <h2>3. Autoplay Video (Muted)</h2>
+    <p><em>Autoplay ke liye 'muted' lagana zaroori hota hai:</em></p>
+    <video width="400" autoplay muted loop controls>
+        <source src="demo-video.mp4" type="video/mp4">
+        Video load nahi hua.
+    </video>
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prachi's Media Gallery</title>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Prachi's Travel & Vlog Hub🌍</h1>
+        <p>Here are My favourite Photos, Travel Music & Vlogs!</p>
+        <hr>
+    </header>
+
+    <main>
+        <!--IMG ELEMENT-->
+        <section>
+            <h2>1. My Favourite Destination (Image)</h2>
+            <p>This is a Beautiful picture of Bhedaghat (Marble Rocks) in Jabalpur.</p>
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600" alt="Beautifil Mountain & River" width="300" height="200">
+        </section>
+        <hr>
+
+        <!--Audio Element-->
+        <section>
+            <h2>2. Relaxing Travel Music(Audio)</h2>
+            <p>Play this peaceful music while reading this blog:</p>
+            <audio controls loop>
+                <source src=https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                Your Browser does not suppot Audio
+            </audio>
+        </section>
+        <hr>
+
+        <!--Video Element-->
+        <section>
+            <h2>3. My Mini Nature Clip(Video)</h2>
+            <p>Watch the video by Pressing the play button.</p>
+            <video width="400" controls
+            poster="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video
+        </video>
+        </section>
+        <hr>
+
+        <!--IFRAME ELEMENT(<iframe>)-->
+        <section>
+            <h2>4. Watch my Youtube Touturial (Iframe)</h2>
+            <p>This video has been embedded directly from Youtube onto our webpage.</p>
+            <iframe src="https://www.youtube.com/embed/qz0aGYrrlhU" frameborder="0" width="400" height="225" title="HTML Tutorial for beginners" allowfullscreen>
+
+            </iframe>
+        </section> 
+        <hr> 
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Created with ❤️ by Prachi</p>
+    </footer>
+</body>
+</html>
